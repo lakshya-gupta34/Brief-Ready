@@ -13,7 +13,7 @@ Paste a project request from chat or email. BriefReady shows what the client *co
 | **Vague-word detector** | 90+ terms in 9 groups ("modern", "ASAP", "simple", "cheap", "etc", "like Airbnb"…). Each comes with a better way to say it and a question. |
 | **Tension detector** | Spots contradictions: "simple" but 4+ features, urgent but large scope, "cheap" and "premium", two different dates, single page vs many pages. |
 | **Assumption audit** | The brief ends with how many quoted statements it used, how many assumptions it made (always 0) and how many items are "To be confirmed". |
-| **Prioritised questions** | Ranked "Ask first / Important / Nice to know", copyable as a WhatsApp or email message in a friendly or formal tone. |
+| **Prioritised questions** | Ranked "Ask first / Important / Nice to know", copyable as a WhatsApp or email message in afriendly or formal tone. |
 | **Client-reply round trip** | Paste the client's answer; BriefReady re-reads everything and shows which open areas got resolved and how the readiness score moved. |
 | **On-device trained model** | A small classifier trained for this project reads each sentence and says which of 15 things it covers. It runs in the browser (no API, no key), catches wording the rules miss (for example Hinglish "kal tak chahiye"), and explains what it picked up. It can raise Missing to Unclear but can never create Confirmed. See `docs/MODEL_CARD.md`. |
 | **Optional AI assist** | An LLM may suggest extra items, but each one is kept only if its quote is found in the text. Rejections are counted and shown. |
@@ -31,7 +31,6 @@ Paste a project request from chat or email. BriefReady shows what the client *co
 Honest notes:
 
 - The model is a linear classifier on word and letter n-grams, not a fine-tuned transformer. It runs in the browser in about 0.8 MB.
-- The "not sure" band exists because predictions in it were right only about a third of the time, against about 90% above the threshold.
 - The 15 labelled conversations and both test sets were written by the team. Scores are estimates.
 - The questionnaire needs no database: questions and answers travel inside the link. Very long conversations are left out of the link and must be pasted again.
 - PDF cannot print Devanagari; those quotes appear in the Word file.
@@ -79,9 +78,6 @@ npm run build
 ```
 ## Enabling AI assist (optional)
 
-AI assist runs in `api/ai.ts` and needs one key on the server. Pick one:
+AI assist runs in `api/ai.ts` and needs one key on the server.
 
 - **Free:** create a key at https://aistudio.google.com and set `GEMINI_API_KEY`. Optionally set `GEMINI_MODEL` (default `gemini-3.5-flash-lite`; if you get an error, pick a free model listed in AI Studio).
-- **Paid:** set `ANTHROPIC_API_KEY` (optionally `ANTHROPIC_MODEL`).
-
-If both are set, Gemini is used. On Vercel, add the variable under Settings > Environment Variables and redeploy. Locally, put it in `.env.local` and run `vercel dev` (plain `npm run dev` does not run the `api/` folder).
