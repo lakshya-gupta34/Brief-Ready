@@ -1,0 +1,101 @@
+{
+ "train_size": 9000,
+ "val_size": 38,
+ "test_size": 103,
+ "C": 1,
+ "labels": {
+  "deliverable": {
+   "support": 12,
+   "precision": 0.9,
+   "recall": 0.75,
+   "f1": 0.818
+  },
+  "pages": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "features": {
+   "support": 18,
+   "precision": 0.9,
+   "recall": 0.5,
+   "f1": 0.643
+  },
+  "content": {
+   "support": 5,
+   "precision": 0.833,
+   "recall": 1.0,
+   "f1": 0.909
+  },
+  "deadline": {
+   "support": 7,
+   "precision": 0.875,
+   "recall": 1.0,
+   "f1": 0.933
+  },
+  "budget": {
+   "support": 7,
+   "precision": 1.0,
+   "recall": 0.714,
+   "f1": 0.833
+  },
+  "done": {
+   "support": 5,
+   "precision": 1.0,
+   "recall": 0.8,
+   "f1": 0.889
+  },
+  "platform": {
+   "support": 7,
+   "precision": 1.0,
+   "recall": 0.714,
+   "f1": 0.833
+  },
+  "design": {
+   "support": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "audience": {
+   "support": 8,
+   "precision": 1.0,
+   "recall": 0.375,
+   "f1": 0.545
+  },
+  "revisions": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "hosting": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "integrations": {
+   "support": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "scope_out": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 0.75,
+   "f1": 0.857
+  },
+  "vague": {
+   "support": 19,
+   "precision": 0.769,
+   "recall": 0.526,
+   "f1": 0.625
+  }
+ },
+ "micro_f1": 0.812,
+ "macro_f1": 0.859,
+ "exact_match": 0.68
+}

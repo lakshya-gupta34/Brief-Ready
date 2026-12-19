@@ -1,0 +1,591 @@
+{
+ "clause": {
+  "size": 103,
+  "rules": {
+   "per": {
+    "deliverable": {
+     "p": 0.75,
+     "r": 0.75,
+     "f1": 0.75,
+     "support": 12
+    },
+    "pages": {
+     "p": 1,
+     "r": 0.75,
+     "f1": 0.857,
+     "support": 4
+    },
+    "features": {
+     "p": 0.579,
+     "r": 0.611,
+     "f1": 0.595,
+     "support": 18
+    },
+    "content": {
+     "p": 1,
+     "r": 0.4,
+     "f1": 0.571,
+     "support": 5
+    },
+    "deadline": {
+     "p": 1,
+     "r": 0.571,
+     "f1": 0.727,
+     "support": 7
+    },
+    "budget": {
+     "p": 1,
+     "r": 0.286,
+     "f1": 0.444,
+     "support": 7
+    },
+    "done": {
+     "p": 0.5,
+     "r": 0.2,
+     "f1": 0.286,
+     "support": 5
+    },
+    "platform": {
+     "p": 0.8,
+     "r": 0.571,
+     "f1": 0.667,
+     "support": 7
+    },
+    "design": {
+     "p": 1,
+     "r": 0.667,
+     "f1": 0.8,
+     "support": 6
+    },
+    "audience": {
+     "p": 0.857,
+     "r": 0.75,
+     "f1": 0.8,
+     "support": 8
+    },
+    "revisions": {
+     "p": 1,
+     "r": 0.5,
+     "f1": 0.667,
+     "support": 4
+    },
+    "hosting": {
+     "p": 1,
+     "r": 0.75,
+     "f1": 0.857,
+     "support": 4
+    },
+    "integrations": {
+     "p": 1,
+     "r": 0.667,
+     "f1": 0.8,
+     "support": 6
+    },
+    "scope_out": {
+     "p": 1,
+     "r": 0.5,
+     "f1": 0.667,
+     "support": 4
+    },
+    "vague": {
+     "p": 0.882,
+     "r": 0.789,
+     "f1": 0.833,
+     "support": 19
+    }
+   },
+   "micro": 0.706,
+   "macro": 0.688
+  },
+  "model": {
+   "per": {
+    "deliverable": {
+     "p": 0.909,
+     "r": 0.833,
+     "f1": 0.87,
+     "support": 12
+    },
+    "pages": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "features": {
+     "p": 0.9,
+     "r": 0.5,
+     "f1": 0.643,
+     "support": 18
+    },
+    "content": {
+     "p": 0.833,
+     "r": 1,
+     "f1": 0.909,
+     "support": 5
+    },
+    "deadline": {
+     "p": 0.778,
+     "r": 1,
+     "f1": 0.875,
+     "support": 7
+    },
+    "budget": {
+     "p": 1,
+     "r": 0.714,
+     "f1": 0.833,
+     "support": 7
+    },
+    "done": {
+     "p": 0.833,
+     "r": 1,
+     "f1": 0.909,
+     "support": 5
+    },
+    "platform": {
+     "p": 0.857,
+     "r": 0.857,
+     "f1": 0.857,
+     "support": 7
+    },
+    "design": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 6
+    },
+    "audience": {
+     "p": 1,
+     "r": 0.5,
+     "f1": 0.667,
+     "support": 8
+    },
+    "revisions": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "hosting": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "integrations": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 6
+    },
+    "scope_out": {
+     "p": 0.8,
+     "r": 1,
+     "f1": 0.889,
+     "support": 4
+    },
+    "vague": {
+     "p": 0.833,
+     "r": 0.526,
+     "f1": 0.645,
+     "support": 19
+    }
+   },
+   "micro": 0.828,
+   "macro": 0.873
+  },
+  "hybrid": {
+   "per": {
+    "deliverable": {
+     "p": 0.786,
+     "r": 0.917,
+     "f1": 0.846,
+     "support": 12
+    },
+    "pages": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "features": {
+     "p": 0.609,
+     "r": 0.778,
+     "f1": 0.683,
+     "support": 18
+    },
+    "content": {
+     "p": 0.833,
+     "r": 1,
+     "f1": 0.909,
+     "support": 5
+    },
+    "deadline": {
+     "p": 0.778,
+     "r": 1,
+     "f1": 0.875,
+     "support": 7
+    },
+    "budget": {
+     "p": 1,
+     "r": 0.714,
+     "f1": 0.833,
+     "support": 7
+    },
+    "done": {
+     "p": 0.714,
+     "r": 1,
+     "f1": 0.833,
+     "support": 5
+    },
+    "platform": {
+     "p": 0.75,
+     "r": 0.857,
+     "f1": 0.8,
+     "support": 7
+    },
+    "design": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 6
+    },
+    "audience": {
+     "p": 0.875,
+     "r": 0.875,
+     "f1": 0.875,
+     "support": 8
+    },
+    "revisions": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "hosting": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "integrations": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 6
+    },
+    "scope_out": {
+     "p": 0.8,
+     "r": 1,
+     "f1": 0.889,
+     "support": 4
+    },
+    "vague": {
+     "p": 0.8,
+     "r": 0.842,
+     "f1": 0.821,
+     "support": 19
+    }
+   },
+   "micro": 0.849,
+   "macro": 0.891
+  }
+ },
+ "hinglish": {
+  "size": 80,
+  "rules": {
+   "per": {
+    "deliverable": {
+     "p": 0.4,
+     "r": 0.286,
+     "f1": 0.333,
+     "support": 7
+    },
+    "pages": {
+     "p": 1,
+     "r": 0.5,
+     "f1": 0.667,
+     "support": 4
+    },
+    "features": {
+     "p": 0.7,
+     "r": 0.583,
+     "f1": 0.636,
+     "support": 12
+    },
+    "content": {
+     "p": 0,
+     "r": 0,
+     "f1": 0,
+     "support": 4
+    },
+    "deadline": {
+     "p": 0,
+     "r": 0,
+     "f1": 0,
+     "support": 5
+    },
+    "budget": {
+     "p": 1,
+     "r": 0.2,
+     "f1": 0.333,
+     "support": 5
+    },
+    "done": {
+     "p": 0,
+     "r": 0,
+     "f1": 0,
+     "support": 4
+    },
+    "platform": {
+     "p": 0.6,
+     "r": 0.6,
+     "f1": 0.6,
+     "support": 5
+    },
+    "design": {
+     "p": 1,
+     "r": 0.333,
+     "f1": 0.5,
+     "support": 3
+    },
+    "audience": {
+     "p": 1,
+     "r": 0.714,
+     "f1": 0.833,
+     "support": 7
+    },
+    "revisions": {
+     "p": 1,
+     "r": 0.25,
+     "f1": 0.4,
+     "support": 4
+    },
+    "hosting": {
+     "p": 1,
+     "r": 0.75,
+     "f1": 0.857,
+     "support": 4
+    },
+    "integrations": {
+     "p": 1,
+     "r": 0.5,
+     "f1": 0.667,
+     "support": 4
+    },
+    "scope_out": {
+     "p": 1,
+     "r": 0.75,
+     "f1": 0.857,
+     "support": 4
+    },
+    "vague": {
+     "p": 1,
+     "r": 0.3,
+     "f1": 0.462,
+     "support": 10
+    }
+   },
+   "micro": 0.537,
+   "macro": 0.476
+  },
+  "model": {
+   "per": {
+    "deliverable": {
+     "p": 1,
+     "r": 0.571,
+     "f1": 0.727,
+     "support": 7
+    },
+    "pages": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "features": {
+     "p": 0.778,
+     "r": 0.583,
+     "f1": 0.667,
+     "support": 12
+    },
+    "content": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "deadline": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 5
+    },
+    "budget": {
+     "p": 1,
+     "r": 0.8,
+     "f1": 0.889,
+     "support": 5
+    },
+    "done": {
+     "p": 1,
+     "r": 0.75,
+     "f1": 0.857,
+     "support": 4
+    },
+    "platform": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 5
+    },
+    "design": {
+     "p": 0.75,
+     "r": 1,
+     "f1": 0.857,
+     "support": 3
+    },
+    "audience": {
+     "p": 1,
+     "r": 0.571,
+     "f1": 0.727,
+     "support": 7
+    },
+    "revisions": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "hosting": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "integrations": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "scope_out": {
+     "p": 0.8,
+     "r": 1,
+     "f1": 0.889,
+     "support": 4
+    },
+    "vague": {
+     "p": 0.909,
+     "r": 1,
+     "f1": 0.952,
+     "support": 10
+    }
+   },
+   "micro": 0.885,
+   "macro": 0.904
+  },
+  "hybrid": {
+   "per": {
+    "deliverable": {
+     "p": 0.625,
+     "r": 0.714,
+     "f1": 0.667,
+     "support": 7
+    },
+    "pages": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "features": {
+     "p": 0.688,
+     "r": 0.917,
+     "f1": 0.786,
+     "support": 12
+    },
+    "content": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "deadline": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 5
+    },
+    "budget": {
+     "p": 1,
+     "r": 0.8,
+     "f1": 0.889,
+     "support": 5
+    },
+    "done": {
+     "p": 1,
+     "r": 0.75,
+     "f1": 0.857,
+     "support": 4
+    },
+    "platform": {
+     "p": 0.714,
+     "r": 1,
+     "f1": 0.833,
+     "support": 5
+    },
+    "design": {
+     "p": 0.75,
+     "r": 1,
+     "f1": 0.857,
+     "support": 3
+    },
+    "audience": {
+     "p": 1,
+     "r": 0.857,
+     "f1": 0.923,
+     "support": 7
+    },
+    "revisions": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "hosting": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "integrations": {
+     "p": 1,
+     "r": 1,
+     "f1": 1,
+     "support": 4
+    },
+    "scope_out": {
+     "p": 0.8,
+     "r": 1,
+     "f1": 0.889,
+     "support": 4
+    },
+    "vague": {
+     "p": 0.909,
+     "r": 1,
+     "f1": 0.952,
+     "support": 10
+    }
+   },
+   "micro": 0.889,
+   "macro": 0.91
+  }
+ },
+ "request": {
+  "checks": 101,
+  "rulesCorrect": 101,
+  "hybridCorrect": 100,
+  "rulesFalseAlarms": 0,
+  "hybridFalseAlarms": 1
+ }
+}

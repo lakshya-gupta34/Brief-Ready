@@ -1,0 +1,623 @@
+[
+ {
+  "text": "my dentist clinic needs a website to show our services",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "we want patients to be able to book appointments online",
+  "labels": [
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "launch is planned for 1 october",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "the budget is around 75000 rupees",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "I can give you 30k and not a rupee more",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "mobile app for delivering groceries, android only",
+  "labels": [
+   "deliverable",
+   "platform"
+  ]
+ },
+ {
+  "text": "there will be six pages in total",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "only home and contact page needed",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "we don't need a blog right now",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "admin login for staff to update prices",
+  "labels": [
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "will you be hosting it or should we arrange it",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "domain is already bought on godaddy",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "our designer will send all the icons and images",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "you'll have to write the about us text",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "keep the colour theme orange and white",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "we have a style guide pdf, will mail it",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "needs to look professional",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "should be super easy for old people",
+  "labels": [
+   "vague",
+   "audience"
+  ]
+ },
+ {
+  "text": "something fast and cheap",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "it has to be modern but not too flashy",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "maybe add a chat thingy later",
+  "labels": [
+   "vague",
+   "features"
+  ]
+ },
+ {
+  "text": "and other stuff like that",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "get it done asap please",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "stripe for payments please",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "connect google maps so people can find the shop",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "send an email through mailchimp when someone signs up",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "final payment only after our manager tests everything",
+  "labels": [
+   "done",
+   "budget"
+  ]
+ },
+ {
+  "text": "the job is finished when every form sends an email",
+  "labels": [
+   "done"
+  ]
+ },
+ {
+  "text": "once the client says ok we close the project",
+  "labels": [
+   "done"
+  ]
+ },
+ {
+  "text": "it should run fine on chrome and safari",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "use python and django for the backend",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "nothing fancy, plain html is okay",
+  "labels": [
+   "platform",
+   "vague"
+  ]
+ },
+ {
+  "text": "3 revisions included right",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "we will review in a week after each version",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "my customers are mostly women between 25 and 40",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "built for school teachers who aren't technical",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "need an online store for my jewellery business",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "looking for a freelancer to build a crm tool",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "poster for the college fest",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "please design a brochure, a4 size",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "dashboard with weekly sales charts",
+  "labels": [
+   "deliverable",
+   "features"
+  ]
+ },
+ {
+  "text": "users should be able to filter products by price",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "add a wishlist and ratings",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "people need to pay with upi",
+  "labels": [
+   "features",
+   "integrations"
+  ]
+ },
+ {
+  "text": "I want order tracking for customers",
+  "labels": [
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "ship it before diwali",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "need delivery in 10 days",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "the event is on 22 nov so it must be done by 15 nov",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "timeline is flexible",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "we are a small team in nagpur",
+  "labels": []
+ },
+ {
+  "text": "thank you so much for your help",
+  "labels": []
+ },
+ {
+  "text": "please call me after 6 pm",
+  "labels": []
+ },
+ {
+  "text": "my last developer disappeared",
+  "labels": []
+ },
+ {
+  "text": "hope you are having a great week",
+  "labels": []
+ },
+ {
+  "text": "i got your number from rohit",
+  "labels": []
+ },
+ {
+  "text": "hi there",
+  "labels": []
+ },
+ {
+  "text": "bhai ek website banani hai",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "payment upi se hona chahiye",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "budget 40 hazaar tak hai",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "kal tak chahiye",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "photos main bhej dunga",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "mobile pe achha chalna chahiye",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "design thoda stylish rakhna",
+  "labels": [
+   "vague",
+   "design"
+  ]
+ },
+ {
+  "text": "sirf ek page chahiye",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "4 screens in the app, login, home, profile and settings",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "no payment gateway in phase one",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "skip the admin panel for the first release",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "excluding seo work",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "we will test it ourselves before paying",
+  "labels": [
+   "done",
+   "budget"
+  ]
+ },
+ {
+  "text": "success means 200 signups in a month",
+  "labels": [
+   "done"
+  ]
+ },
+ {
+  "text": "use the same layout as airbnb",
+  "labels": [
+   "vague",
+   "design"
+  ]
+ },
+ {
+  "text": "like swiggy but for tiffin services",
+  "labels": [
+   "vague",
+   "deliverable"
+  ]
+ },
+ {
+  "text": "the look should match our shop sign, deep green and gold",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "we want it to feel trustworthy",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "users sign in with google",
+  "labels": [
+   "features",
+   "integrations"
+  ]
+ },
+ {
+  "text": "newsletter signup in the footer",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "multi language, hindi and english",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "needs to work offline too",
+  "labels": [
+   "features",
+   "platform"
+  ]
+ },
+ {
+  "text": "ui in figma is ready",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "two weeks tops",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "launch by end of month",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "my budget is flexible",
+  "labels": [
+   "vague",
+   "budget"
+  ]
+ },
+ {
+  "text": "i can pay 50 percent advance",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "we want a quick turnaround",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "reasonable price please",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "the portal is for our employees only",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "visitors will mostly be tourists",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "who maintains it after launch",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "we need 6 months of support after go live",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "unlimited changes till we are satisfied",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "one person on our side will give all feedback",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "we'll provide the product catalogue as an excel sheet",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "I already have professional photos",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "build a chatbot for our faq",
+  "labels": [
+   "deliverable",
+   "features"
+  ]
+ },
+ {
+  "text": "create an explainer video of 60 seconds",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "website for my yoga classes with a booking form",
+  "labels": [
+   "deliverable",
+   "features"
+  ]
+ },
+ {
+  "text": "Please make it responsive",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "should load fast",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "write clean code",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "we want a premium feel",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "Looking forward to your reply",
+  "labels": []
+ },
+ {
+  "text": "Sorry for the long message",
+  "labels": []
+ },
+ {
+  "text": "we sell organic honey",
+  "labels": []
+ }
+]

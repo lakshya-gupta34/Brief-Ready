@@ -1,0 +1,474 @@
+[
+ {
+  "text": "mujhe apni dukaan ke liye ek website banwani hai",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "hume ek mobile app chahiye jisme customers order kar sakein",
+  "labels": [
+   "deliverable",
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "15 tareekh tak kaam khatam ho jana chahiye",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "budget lagbhag 30 hazaar ka hai",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "isme login aur payment dono hona chahiye",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "kul 6 pages honge",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "sirf home aur contact page chahiye",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "photos aur logo hum bhejenge",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "text aapko hi likhna padega",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "design thoda premium lage",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "jaldi se jaldi chahiye",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "sasta rakhna bhai",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "blog abhi nahi chahiye",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "admin panel pehle version mein nahi chahiye",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "hosting aap sambhal lena",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "domain humne pehle se le rakha hai",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "humare students isse use karenge",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "android aur iphone dono pe chalna chahiye",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "react mein banana please",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "hamara brand color neela aur safed hai",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "figma ka design ready hai",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "do baar changes free honge na",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "har draft ke baad hum feedback denge",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "razorpay se payment lena hai",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "whatsapp pe notification jana chahiye",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "jab hamare manager approve kar denge tab kaam complete maana jayega",
+  "labels": [
+   "done"
+  ]
+ },
+ {
+  "text": "testing ke baad hi final payment hoga",
+  "labels": [
+   "done",
+   "budget"
+  ]
+ },
+ {
+  "text": "kuch accha sa bana do",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "namaste sir, kaise hain aap",
+  "labels": []
+ },
+ {
+  "text": "dhanyavaad",
+  "labels": []
+ },
+ {
+  "text": "main pune se hoon",
+  "labels": []
+ },
+ {
+  "text": "aapka number mujhe rohit ne diya",
+  "labels": []
+ },
+ {
+  "text": "kal call kar sakte hain kya",
+  "labels": []
+ },
+ {
+  "text": "is hafte ke end tak live karna hai",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "50 hazaar se zyada nahi de sakta",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "advance aadha, baaki delivery pe",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "website mein gallery aur contact form chahiye",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "online store banana hai kapdon ka",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "ek hi page ka landing page chahiye",
+  "labels": [
+   "pages",
+   "deliverable"
+  ]
+ },
+ {
+  "text": "logo bhi design kar dena",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "sab kuch simple rakhna",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "wordpress use kar sakte ho",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "mobile pe smooth chalna chahiye",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "customers apna order track kar sakein",
+  "labels": [
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "invoice download ka option bhi dena",
+  "labels": [
+   "features"
+  ]
+ },
+ {
+  "text": "launch diwali se pehle karna hai",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "do hafte mein chahiye",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "website thodi fast bhi honi chahiye",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "seo ka kaam include nahi hai",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "maintenance ke liye 3 mahine ka support chahiye",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "sab kuch mere kehne ke baad hi live hoga",
+  "labels": [
+   "done"
+  ]
+ },
+ {
+  "text": "unlimited changes chahiye jab tak khush na ho jaye",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "google maps lagana hai shop ka",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "hamare staff ke liye admin login",
+  "labels": [
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "hum apne products ki list excel mein denge",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "jaisa zomato hai waisa hi bana do",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "ok bhai thik hai",
+  "labels": []
+ },
+ {
+  "text": "kitne din lagenge",
+  "labels": []
+ },
+ {
+  "text": "koi problem nahi, main wait karunga",
+  "labels": []
+ },
+ {
+  "text": "hamare 200 customers rozana aate hain",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "मुझे अपनी दुकान के लिए एक वेबसाइट चाहिए",
+  "labels": [
+   "deliverable"
+  ]
+ },
+ {
+  "text": "बजट 40 हज़ार है",
+  "labels": [
+   "budget"
+  ]
+ },
+ {
+  "text": "20 जनवरी तक चाहिए",
+  "labels": [
+   "deadline"
+  ]
+ },
+ {
+  "text": "डिज़ाइन आधुनिक और सुंदर होना चाहिए",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "फोटो और लोगो हम भेजेंगे",
+  "labels": [
+   "content"
+  ]
+ },
+ {
+  "text": "सिर्फ पाँच पेज चाहिए",
+  "labels": [
+   "pages"
+  ]
+ },
+ {
+  "text": "ऐप एंड्रॉइड पर चलना चाहिए",
+  "labels": [
+   "platform"
+  ]
+ },
+ {
+  "text": "ब्लॉग अभी नहीं चाहिए",
+  "labels": [
+   "scope_out"
+  ]
+ },
+ {
+  "text": "पेमेंट रेज़रपे से होना चाहिए",
+  "labels": [
+   "integrations",
+   "features"
+  ]
+ },
+ {
+  "text": "जल्दी चाहिए",
+  "labels": [
+   "vague"
+  ]
+ },
+ {
+  "text": "नमस्ते सर",
+  "labels": []
+ },
+ {
+  "text": "धन्यवाद",
+  "labels": []
+ },
+ {
+  "text": "ग्राहक ऑनलाइन ऑर्डर कर सकें",
+  "labels": [
+   "features",
+   "audience"
+  ]
+ },
+ {
+  "text": "होस्टिंग आप देख लेना",
+  "labels": [
+   "hosting"
+  ]
+ },
+ {
+  "text": "दो बार बदलाव मुफ्त होंगे",
+  "labels": [
+   "revisions"
+  ]
+ },
+ {
+  "text": "हमारे ब्रांड का रंग नीला है",
+  "labels": [
+   "design"
+  ]
+ },
+ {
+  "text": "मैनेजर की मंजूरी के बाद ही काम पूरा माना जाएगा",
+  "labels": [
+   "done"
+  ]
+ },
+ {
+  "text": "वेबसाइट सस्ती और अच्छी चाहिए",
+  "labels": [
+   "vague",
+   "deliverable"
+  ]
+ },
+ {
+  "text": "विद्यार्थी इसे इस्तेमाल करेंगे",
+  "labels": [
+   "audience"
+  ]
+ },
+ {
+  "text": "लॉगिन और सर्च होना चाहिए",
+  "labels": [
+   "features"
+  ]
+ }
+]

@@ -1,0 +1,509 @@
+{
+ "train_size": 17500,
+ "val_size": 74,
+ "C": 4,
+ "sets": {
+  "english": {
+   "size": 103,
+   "round2": {
+    "micro_f1": 0.812,
+    "macro_f1": 0.859,
+    "exact_match": 0.68,
+    "labels": {
+     "deliverable": {
+      "support": 12,
+      "precision": 0.9,
+      "recall": 0.75,
+      "f1": 0.818
+     },
+     "pages": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "features": {
+      "support": 18,
+      "precision": 0.9,
+      "recall": 0.5,
+      "f1": 0.643
+     },
+     "content": {
+      "support": 5,
+      "precision": 0.833,
+      "recall": 1.0,
+      "f1": 0.909
+     },
+     "deadline": {
+      "support": 7,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.933
+     },
+     "budget": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 0.714,
+      "f1": 0.833
+     },
+     "done": {
+      "support": 5,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.889
+     },
+     "platform": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 0.714,
+      "f1": 0.833
+     },
+     "design": {
+      "support": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "audience": {
+      "support": 8,
+      "precision": 1.0,
+      "recall": 0.375,
+      "f1": 0.545
+     },
+     "revisions": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "hosting": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "integrations": {
+      "support": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "scope_out": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857
+     },
+     "vague": {
+      "support": 19,
+      "precision": 0.769,
+      "recall": 0.526,
+      "f1": 0.625
+     }
+    }
+   },
+   "round3": {
+    "micro_f1": 0.828,
+    "macro_f1": 0.873,
+    "exact_match": 0.738,
+    "labels": {
+     "deliverable": {
+      "support": 12,
+      "precision": 0.909,
+      "recall": 0.833,
+      "f1": 0.87
+     },
+     "pages": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "features": {
+      "support": 18,
+      "precision": 0.9,
+      "recall": 0.5,
+      "f1": 0.643
+     },
+     "content": {
+      "support": 5,
+      "precision": 0.833,
+      "recall": 1.0,
+      "f1": 0.909
+     },
+     "deadline": {
+      "support": 7,
+      "precision": 0.778,
+      "recall": 1.0,
+      "f1": 0.875
+     },
+     "budget": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 0.714,
+      "f1": 0.833
+     },
+     "done": {
+      "support": 5,
+      "precision": 0.833,
+      "recall": 1.0,
+      "f1": 0.909
+     },
+     "platform": {
+      "support": 7,
+      "precision": 0.857,
+      "recall": 0.857,
+      "f1": 0.857
+     },
+     "design": {
+      "support": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "audience": {
+      "support": 8,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667
+     },
+     "revisions": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "hosting": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "integrations": {
+      "support": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "scope_out": {
+      "support": 4,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.889
+     },
+     "vague": {
+      "support": 19,
+      "precision": 0.833,
+      "recall": 0.526,
+      "f1": 0.645
+     }
+    },
+    "abstain": {
+     "band_pairs": 23,
+     "band_precision": 0.348,
+     "confident_precision": 0.899,
+     "positives_in_band": 8,
+     "positives_total": 116
+    }
+   }
+  },
+  "hinglish": {
+   "size": 80,
+   "round2": {
+    "micro_f1": 0.59,
+    "macro_f1": 0.573,
+    "exact_match": 0.438,
+    "labels": {
+     "deliverable": {
+      "support": 7,
+      "precision": 0.667,
+      "recall": 0.286,
+      "f1": 0.4
+     },
+     "pages": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857
+     },
+     "features": {
+      "support": 12,
+      "precision": 0.5,
+      "recall": 0.333,
+      "f1": 0.4
+     },
+     "content": {
+      "support": 4,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75
+     },
+     "deadline": {
+      "support": 5,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.769
+     },
+     "budget": {
+      "support": 5,
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6
+     },
+     "done": {
+      "support": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "platform": {
+      "support": 5,
+      "precision": 0.667,
+      "recall": 0.8,
+      "f1": 0.727
+     },
+     "design": {
+      "support": 3,
+      "precision": 0.333,
+      "recall": 0.333,
+      "f1": 0.333
+     },
+     "audience": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 0.429,
+      "f1": 0.6
+     },
+     "revisions": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857
+     },
+     "hosting": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667
+     },
+     "integrations": {
+      "support": 4,
+      "precision": 0.667,
+      "recall": 0.5,
+      "f1": 0.571
+     },
+     "scope_out": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+     },
+     "vague": {
+      "support": 10,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667
+     }
+    }
+   },
+   "round3": {
+    "micro_f1": 0.885,
+    "macro_f1": 0.904,
+    "exact_match": 0.8,
+    "labels": {
+     "deliverable": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 0.571,
+      "f1": 0.727
+     },
+     "pages": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "features": {
+      "support": 12,
+      "precision": 0.778,
+      "recall": 0.583,
+      "f1": 0.667
+     },
+     "content": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "deadline": {
+      "support": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "budget": {
+      "support": 5,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.889
+     },
+     "done": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857
+     },
+     "platform": {
+      "support": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "design": {
+      "support": 3,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.857
+     },
+     "audience": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 0.571,
+      "f1": 0.727
+     },
+     "revisions": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "hosting": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "integrations": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "scope_out": {
+      "support": 4,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.889
+     },
+     "vague": {
+      "support": 10,
+      "precision": 0.909,
+      "recall": 1.0,
+      "f1": 0.952
+     }
+    },
+    "abstain": {
+     "band_pairs": 11,
+     "band_precision": 0.545,
+     "confident_precision": 0.932,
+     "positives_in_band": 6,
+     "positives_total": 82
+    }
+   }
+  }
+ },
+ "test_size": 103,
+ "micro_f1": 0.828,
+ "labels": {
+  "deliverable": {
+   "support": 12,
+   "precision": 0.909,
+   "recall": 0.833,
+   "f1": 0.87
+  },
+  "pages": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "features": {
+   "support": 18,
+   "precision": 0.9,
+   "recall": 0.5,
+   "f1": 0.643
+  },
+  "content": {
+   "support": 5,
+   "precision": 0.833,
+   "recall": 1.0,
+   "f1": 0.909
+  },
+  "deadline": {
+   "support": 7,
+   "precision": 0.778,
+   "recall": 1.0,
+   "f1": 0.875
+  },
+  "budget": {
+   "support": 7,
+   "precision": 1.0,
+   "recall": 0.714,
+   "f1": 0.833
+  },
+  "done": {
+   "support": 5,
+   "precision": 0.833,
+   "recall": 1.0,
+   "f1": 0.909
+  },
+  "platform": {
+   "support": 7,
+   "precision": 0.857,
+   "recall": 0.857,
+   "f1": 0.857
+  },
+  "design": {
+   "support": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "audience": {
+   "support": 8,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.667
+  },
+  "revisions": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "hosting": {
+   "support": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "integrations": {
+   "support": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "scope_out": {
+   "support": 4,
+   "precision": 0.8,
+   "recall": 1.0,
+   "f1": 0.889
+  },
+  "vague": {
+   "support": 19,
+   "precision": 0.833,
+   "recall": 0.526,
+   "f1": 0.645
+  }
+ }
+}
